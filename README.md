@@ -1,2 +1,2 @@
 # StudyHubb
-nteractive Learning and Multiplayer Study Platform
+Interactive Learning and Multiplayer Study Platform
