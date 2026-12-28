@@ -1,0 +1,75 @@
+@font-face{font-family:DM;src:url(vendor/dm-sans-latin-wght-normal.woff2) format('woff2');font-weight:100 1000;font-display:swap}
+@font-face{font-family:Jakarta;src:url(vendor/plus-jakarta-sans-latin-wght-normal.woff2) format('woff2');font-weight:200 800;font-display:swap}
+html body{
+ --bg:#f6f6fb;--side:white;--surface:white;--card:#fff;--surface2:#efeff7;--border:#e2e2ee;--txt:#201e31;--sub:#656478;--mut:#737187;
+ --accent:#7250c5;--accent-bg:#ede7fe;--btn:#7955d4;--onbtn:#fff;--danger:#b33052;--green:#157652;
+ background:var(--bg)!important;color:var(--txt)!important;padding:0!important;color-scheme:light;
+}
+html body.dark{
+ --bg:#101016;--side:#16161f;--surface:#1b1b26;--card:#1e1e2a;--surface2:#262634;--border:#2d2d3c;--txt:#f6f5fc;--sub:#b5b4c7;--mut:#9695ad;
+ --accent:#b99cff;--accent-bg:#35294f;--btn:#b59afa;--onbtn:#211637;--danger:#ff8ca2;--green:#72deb1;color-scheme:dark
+}
+#workspace{display:block;width:100%;min-height:100dvh;font:15px DM,sans-serif}
+html body #siteHeader,html body #siteFooter,#shMenuBtn,#studyhubRailToggle{display:none!important}
+html body #app{width:100%!important;max-width:none!important;margin:0!important;padding:0!important;background:transparent!important}
+#app *,#shLiveToast{font-family:DM,system-ui,sans-serif}
+#app h1,#app h2,#app h3{font-family:Jakarta,DM,sans-serif;letter-spacing:-.025em}
+html body #app :is(.container,.game-center-page){width:100%!important;max-width:100%!important;margin:0!important;padding:0!important}
+html body #app :is(.page,.gc-card,.gc-quick-join,.form-box,.subject-card,.gc-hero,.sh-profile-section,.sh-profile-head,.notes-sidebar,.notes-editor){border:1px solid var(--border)!important;border-radius:18px!important;background:var(--surface)!important;color:var(--txt)!important;box-shadow:none!important}
+html body #app .page{padding:clamp(15px,2vw,30px)!important}
+html body #app :is(.gc-card h3,.gc-card p,.gc-quick-join h2,.gc-section-head h2,.gc-hero h1,.gc-hero p,.gc-quick-join p,.back,.sh-profile-head h1){color:var(--txt)!important}
+html body #app :is(.gc-eyebrow,.back,.subject-card h3){color:var(--accent)!important}
+html body #app :is(.muted,.gc-card p,.gc-quick-join p){color:var(--sub)!important}
+html body #app :is(.gc-card,.gc-quick-join,.note-top-actions,.notes-sidebar,.sh-full-profile,.settings-card) button,html body #app .subject-card button{font-weight:700!important;background:var(--btn)!important;color:var(--onbtn)!important;border:none!important;border-radius:10px!important;box-shadow:none!important}
+html body #app :is(.gc-card,.note-top-actions,.settings-card,.sh-full-profile) button.secondary{background:var(--surface2)!important;color:var(--txt)!important}
+html body #app .gc-hero{background:linear-gradient(90deg,#151132 5%,#15113255),url(assets/sunset.png) center 55% /cover!important;padding:26px!important}
+html body #app .gc-hero :is(h1,p){color:#fff!important}
+#app .gc-feature-strip,#app .gc-hero .gc-eyebrow,#app .gc-status,#app .gc-mode-label,#app .gc-section-head p{display:none!important}
+html body #app .gc-grid{grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr))!important}
+html body #app .gc-card{min-height:220px!important;padding:20px!important}
+html body #app .gc-card-actions{display:flex!important;flex-wrap:wrap!important;gap:8px!important}
+html body #app .gc-card-actions button{flex:1 auto;padding:10px!important;min-width:0!important;width:auto!important}
+html body[data-view=note] #app .notes-sidebar,body[data-view=note] #app .page>p.muted,body[data-view=note] #app .page>h1{display:none!important}
+html body[data-view=note] #app .notes-layout{display:block!important;margin-top:0!important}
+html body[data-view=note] #app .page{border:0!important;background:none!important;padding:0!important}
+html body[data-view=note] #app .notes-editor{width:100%;padding:14px!important;max-width:100%;overflow:hidden}
+html body[data-view=note] #app .notes-editor:fullscreen{overflow:auto}
+html body[data-view=note] #app :is(.note-toolbar,.note-paper-controls,.note-toolbar-size,.note-editor-top,.note-top-actions){border:0!important;background:var(--surface)!important;color:var(--txt)!important;box-shadow:none!important}
+html body[data-view=note] #app .notes-editor :is(.note-toolbar,.note-paper-controls,.note-top-actions) :is(button,label,select){border:none!important;background:var(--surface2)!important;color:var(--txt)!important;border-radius:8px!important;box-shadow:none!important;font-size:13px!important;min-height:32px!important}
+html body[data-view=note] #app .notes-editor button:is(.active,:hover){color:var(--onbtn)!important;background:var(--btn)!important}
+html body[data-view=note] #app .note-title{background:var(--surface)!important;color:var(--txt)!important;border:0!important;font-size:24px!important;font-weight:bold!important}
+html body[data-view=note] #app .paper-sheet{color:#17233b!important;color-scheme:light}
+html body[data-view=note] #app .paper-scroll{max-width:100%;overflow:auto}
+html body[data-view=note] #app .note-content{color:#17233b!important}
+#app #notesEditorPanel .editor-tabs{display:flex;gap:5px;margin:6px 0 12px;border-bottom:1px solid var(--border);flex-wrap:wrap}
+#app #notesEditorPanel .editor-tabs button{background:none;color:var(--sub);font-size:14px;font-weight:650;margin:0;padding:10px 13px;border:0;border-bottom:2px solid transparent;border-radius:0;min-height:38px}
+#app #notesEditorPanel .editor-tabs button[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}
+#app #notesEditorPanel .editor-tabs button:hover{background:var(--surface2)!important;color:var(--txt)!important}
+html body #app #notesEditorPanel .editor-hidden{display:none!important}
+html body #app #notesEditorPanel .editor-tools{display:flex!important;align-items:center;gap:6px!important;flex-wrap:wrap!important;height:auto!important;min-height:0!important;max-height:32vh!important;overflow:auto!important;margin:0 0 12px!important;padding:0!important}
+html body #app #notesEditorPanel #noteMetaFields.editor-tools{display:grid!important}
+html body #app #notesEditorPanel #noteMetaFields input{width:100%;min-width:0;margin:0}
+html body #app #notesEditorPanel .note-title{flex:1;max-width:100%;margin:0}
+html body #app #notesEditorPanel #noteSaveStatus{font-size:12px;margin:0 6px;font-weight:500}
+html body #app #notesEditorPanel #noteDrawingToolbar .active-tool{background:var(--btn)!important;color:var(--onbtn)!important}
+html body #app .sh-full-profile :is(.sh-profile-head,.sh-profile-section){padding:18px!important}
+html body #app .sh-full-profile :is(.sh-profile-progress>div,.sh-profile-stat,.shh-tot>div){background:var(--surface2)!important;border-color:var(--border)!important}
+html body #app .sh-full-profile .sh-profile-avatar{border-color:var(--accent)!important}
+html body #app .gc-arcade-panel{background:var(--surface)!important;color:var(--txt)!important;border-color:var(--border)!important}
+html body #app .gc-arcade-panel>button:not(.danger){background:var(--btn)!important;color:var(--onbtn)!important}
+@media(max-width:600px){
+ html body #app #notesEditorPanel .note-editor-top{padding:0!important}
+ html body #app #notesEditorPanel .editor-tabs{justify-content:space-between;gap:2px}
+ html body #app #notesEditorPanel .editor-tabs button{font-size:12px;padding:8px 4px}
+ html body #app #notesEditorPanel #noteSaveStatus{font-size:11px}
+}
+
+#intro{position:fixed;inset:0;z-index:2147483647;display:grid;place-content:center;justify-items:center;gap:17px;background:linear-gradient(#120c31aa,#120c3188),url(assets/sunset.png) 65% center/cover #120c31;color:white}
+#intro img{width:94px;animation:rise .86s ease both}
+#intro strong{font:800 42px Jakarta,sans-serif;letter-spacing:-2px;animation:rise .85s .15s both}
+#intro i{height:4px;width:165px;border-radius:10px;background:#ceb3ff;animation:loading 1.6s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(22px) scale(.85)}to{opacity:1;transform:none}}
+@keyframes loading{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){#intro *{animation:none!important}}
+body:has(#intro){overflow:hidden}
+#app button:disabled{opacity:.55}
